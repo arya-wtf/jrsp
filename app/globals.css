@@ -1,26 +1,48 @@
 @import "tailwindcss";
 
+@theme {
+  --color-linen: #F5F1EA;
+  --color-ink: #1C1F1A;
+  --color-forest: #2B3A2E;
+  --color-forest-deep: #1a2a1e;
+  --color-forest-mid: #3d5442;
+  --color-steel: #8AA0AE;
+  --color-steel-light: #b8cdd8;
+  --color-stone: #9A948A;
+  --color-cream: #EDE9E0;
+
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-inter-tight);
+
+  --radius-btn: 6px;
+
+  --ease-luxury: cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #F5F1EA;
+  --foreground: #1C1F1A;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter-tight), "Inter", sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5 {
+  font-family: var(--font-fraunces), Georgia, serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background-color: #2B3A2E;
+  color: #F5F1EA;
 }
